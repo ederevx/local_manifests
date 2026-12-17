@@ -43,11 +43,4 @@
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8850/Android.bp" />
   </project>
 
-  <!-- Bundled GApps supplies the Google sysconfig and fs-verity certificate. -->
-  <remove-project name="crdroidandroid/android_vendor_addons" path="vendor/addons" />
-  <project path="vendor/addons" remote="ed" name="proprietary_vendor_addons" revision="crdroid-13" />
-
-  <!-- GApps: build-time provider, inherited only when WITH_GMS is set.
-       crDroid's LatinIME supplies its own Google JNI library. -->
-  <project path="vendor/gapps" remote="ed" name="proprietary_vendor_gapps" revision="crdroid-13" />
 </manifest>
