@@ -12,6 +12,8 @@
   <project path="vendor/lineage-priv" remote="ed" name="android_vendor_lineage-priv" revision="lineage-24.0-msm8998-4.19">
     <linkfile src="keys/keys.mk" dest="vendor/infinity-priv/keys/keys.mk" />
   </project>
+  <remove-project name="vendor_infinity" path="vendor/infinity" />
+  <project path="vendor/infinity" remote="ed" name="vendor_infinity" revision="infinity-17-msm8998-4.19" />
   <project path="vendor/oneplus/msm8998-common" remote="ed" name="proprietary_vendor_oneplus_msm8998-common-4-19" revision="lineage-24.0" />
 
   <!-- Hardware -->
